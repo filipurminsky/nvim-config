@@ -1,8 +1,7 @@
 return {
   {
-    -- Local clone (was "CoreyKaylor/diffbandit.nvim" with version = "*").
-    dir = "~/git/diffbandit/diffbandit.nvim",
-    name = "diffbandit.nvim",
+    "CoreyKaylor/diffbandit.nvim",
+    version = "0.4.*",
     cmd = {
       "DiffBandit",
       "DiffBanditBuffers",
